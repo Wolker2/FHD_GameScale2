@@ -1,0 +1,3 @@
+EXPORTS
+    FHDPlugin_Query
+    FHDPlugin_Initialize
